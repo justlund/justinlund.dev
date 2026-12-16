@@ -1,0 +1,10 @@
+body {
+	font-family: "Helvetica", sans-serif;
+	text-align: justify;
+	hyphens: auto;
+	overflow-wrap: break-word;
+	margin: auto;
+	padding: 1em;
+	max-width: 60em;
+	background-color: #F6F6F6;
+}
